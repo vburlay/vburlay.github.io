@@ -8,13 +8,17 @@ excerpt: 'A year of developing the IQ-Analyse-Tool, from the first prototype to 
 
 *Project journal, 18 December 2026*
 
-In December 2025, as part of my work at AOK Rheinland/Hamburg, I began assessing whether the IQ-Analyse-Tool was feasible. A year later, we have a prototype running on real SAP data. The most important change over that year was how I worked with the customer.
+At AOK Rheinland/Hamburg, I began exploring whether years of SAP BW data could answer new operational questions. The turning point came when I started working with the customer each week to shape the tool around those questions.
 
-## Where the Project Started
+## 2014-2025: The SAP BW Project
 
-The original project began in SAP BW in 2014. Its purpose was to calculate Lücken Target, a measure based on cases involving periods when a person was without AOK coverage. As the original SAP BW project approached completion in December 2025, I saw an opportunity to use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for the IQ-Analyse-Tool, with data analysis and forecasting as its first priorities.
+The original project began in SAP BW in 2014. Its purpose was to calculate Lücken Target, a measure based on cases involving periods when a person was without AOK coverage.
 
-## December 2025 to June 2026
+## December 2025: Assessing the Opportunity
+
+As the original SAP BW project approached completion, I began assessing whether we could use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for the IQ-Analyse-Tool, with data analysis and forecasting as its first priorities.
+
+## January to June 2026: The First Prototype
 
 From January through June, I built a substantial first prototype. It gave us a concrete starting point, but the functionality I had built did not fit the customer's workflow. By June, I could see where my approach had gone wrong. I had brought the customer a finished solution before involving him in deciding what it should do.
 
@@ -30,7 +34,11 @@ In September, I started a new mock-up with synthetic data. By mid-October, the c
 
 Once the customer approved the analytical scope, I sent it to my manager along with a management memorandum explaining the project's purpose and my role. With her agreement, we moved into prototype development.
 
-The customer and I agreed to start with the first block of tasks and see how it worked in practice. If that first block proves useful in testing, we plan to add the second. The results from the second block would then inform whether we extend the tool to the remaining parts of the original project.
+The customer and I agreed to start with the first block of tasks and see how it worked in practice.
+
+### My Role in the Project
+
+As the project developed, I clarified the responsibilities I want to retain as the analytical owner. In line with the management memorandum, I plan to remain responsible for the analytical concept, the mathematical formulation, the forecasting models, and the validation and interpretation of the results. Jupyter notebooks will remain my working environment for exploring data, testing assumptions, and comparing models. I plan to hand over production engineering and deployment architecture to the engineers responsible for running the application in production.
 
 ## December 2026: Practical Testing With SAP Data
 
@@ -38,28 +46,28 @@ The current prototype uses real SAP data and working illustrative forecasting mo
 
 I use Python for data analysis and forecasting, DuckDB for analytical queries, and Dash for the interactive interface.
 
-## What the Prototype Supports Today
+### What the Prototype Supports Today
 
 - **Forecasting.** View actuals, forecasts, and saved calculations for cases and gap days. Compare weekly forecasts with SAP actuals and review average errors alongside the number of matched weeks. Saved values and confirmed differences can be checked against the SAP DSO.
 - **Analysis.** Explore KPIs and trends by first load date (ELAD), snapshot date (IPL), or anchor year, with a cross-tab that links to details in the SAP DSO.
 - **Anomaly investigation.** Review weeks with unusually high gap days among new cases, inspect the largest case's contribution and its source records, or compare two archived IPL snapshots to see which cases explain the difference.
 - **Data quality.** Review errors, check findings, and time coverage for a selected period, then open the affected source records.
 
-## What I Am Testing Now
+### What I Am Testing Now
 
 One question is whether the tool counts cases consistently. A case can appear in several data snapshots. Those snapshots show how the recorded figures evolve, while the forecast needs to count each case once. Another question is whether users can interpret the results for a given cutoff date and see how much uncertainty surrounds the projected total.
 
-## My Role in the Project
-
-As the project developed, I clarified the responsibilities I want to retain as the analytical owner. I plan to remain responsible for the analytical concept, the mathematical formulation of the problem, and the forecasting models. In line with the management memorandum, I will continue to take responsibility for validating the results the application produces and explaining how to interpret them in the operational context. Jupyter notebooks will remain my working environment for exploring the data, testing assumptions, and comparing models.
-
-I plan to hand over production engineering, including deployment architecture, to the engineers responsible for running the application in production.
-
-## What Comes Next
+### Parallel Work: MITx Methods Track
 
 Alongside my work on the IQ-Analyse-Tool, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
 
-In 2027, I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
+## 2027: Model Evaluation
+
+I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
+
+## Longer-Term Plans: Extending the Scope
+
+If the first block proves useful in testing, we plan to add the second. Its results would then inform whether we extend the tool to the remaining parts of the original project.
 
 Our longer-term plan is to extend the tool into prescriptive analytics. After forecasting, the next analytical step would be to assess where targets are at risk and identify risks within the process. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
 
