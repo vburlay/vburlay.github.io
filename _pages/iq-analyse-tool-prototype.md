@@ -36,6 +36,8 @@ The customer and I agreed to start with the first block of tasks and see how it 
 
 The current prototype uses real SAP data and working illustrative forecasting models. The prototype and its current functionality meet the customer's needs for this phase, and we are continuing to test and develop it.
 
+I use Python for data analysis and forecasting, DuckDB for analytical queries, and Dash for the interactive interface.
+
 ## What I Am Testing Now
 
 One question is whether the tool counts cases consistently. A case can appear in several data snapshots. Those snapshots show how the recorded figures evolve, while the forecast needs to count each case once. Another question is whether users can interpret the results for a given cutoff date and see how much uncertainty surrounds the projected total.
@@ -54,4 +56,4 @@ In 2027, I plan to explore the data in Jupyter and compare simple baselines with
 
 Our longer-term plan is to extend the tool into prescriptive analytics. After forecasting, the next analytical step would be to assess where targets are at risk and identify risks within the process. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
 
-If the customer requests a wider rollout, the tool could support two or three more users and apply the same analytical approach to another data source. If that wider use calls for an API, FastAPI is one option for the team responsible for integration.
+If the customer requests a wider rollout, the tool could support two or three more users and apply the same analytical approach to another data source. The engineers responsible for production integration could consider FastAPI for an API and Redis if the application needs caching.
