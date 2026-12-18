@@ -38,6 +38,13 @@ The current prototype uses real SAP data and working illustrative forecasting mo
 
 I use Python for data analysis and forecasting, DuckDB for analytical queries, and Dash for the interactive interface.
 
+## What the Prototype Supports Today
+
+- **Forecasting.** View actuals, forecasts, and saved calculations for cases and gap days. Compare weekly forecasts with SAP actuals and review average errors alongside the number of matched weeks. Saved values and confirmed differences can be checked against the SAP DSO.
+- **Analysis.** Explore KPIs and trends by first load date (ELAD), snapshot date (IPL), or anchor year, with a cross-tab that links to details in the SAP DSO.
+- **Anomaly investigation.** Review weeks with unusually high gap days among new cases, inspect the largest case's contribution and its source records, or compare two archived IPL snapshots to see which cases explain the difference.
+- **Data quality.** Review errors, check findings, and time coverage for a selected period, then open the affected source records.
+
 ## What I Am Testing Now
 
 One question is whether the tool counts cases consistently. A case can appear in several data snapshots. Those snapshots show how the recorded figures evolve, while the forecast needs to count each case once. Another question is whether users can interpret the results for a given cutoff date and see how much uncertainty surrounds the projected total.

@@ -30,9 +30,10 @@ and decision-oriented data workflows.
 
 ### [IQ-Analyse-Tool]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
 
-An operational forecasting prototype developed at AOK Rheinland/Hamburg.
-It shows how many cases and gap days have been recorded, how many are still
-expected, and the projected total by a selected date.
+An operational analytics and forecasting prototype developed at AOK
+Rheinland/Hamburg. It analyzes cases and gap days, compares weekly forecasts
+with SAP HANA actuals, and lets users trace unusual weeks, differences
+between archived snapshots, and data quality findings to the underlying records.
 
 The prototype uses **Python, DuckDB, and Dash** and is undergoing practical
 testing with SAP data. I lead the analytical design, model evaluation, and
