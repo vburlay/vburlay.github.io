@@ -26,6 +26,20 @@ and decision-oriented data workflows.
 
 ---
 
+## Operational Analytics and Forecasting
+
+### [IQ-Analyse-Tool]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+
+An operational forecasting prototype developed at AOK Rheinland/Hamburg.
+It shows how many cases and gap days have been recorded, how many are still
+expected, and the projected total by a selected date.
+
+The prototype uses **Python, DuckDB, and Dash** and is undergoing practical
+testing with SAP data. I lead the analytical design, model evaluation, and
+interpretation of results.
+
+---
+
 ## Computer Vision
 
 ### [Severstal](https://github.com/vburlay/Severstal)
