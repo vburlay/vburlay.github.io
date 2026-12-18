@@ -48,6 +48,8 @@ I plan to hand over production engineering, including deployment architecture, t
 
 ## What Comes Next
 
+Alongside my work on the IQ-Analyse-Tool, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
+
 In 2027, I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
 
 Our longer-term plan is to extend the tool into prescriptive analytics. After forecasting, the next analytical step would be to assess where targets are at risk and identify risks within the process. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
