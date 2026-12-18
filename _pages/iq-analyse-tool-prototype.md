@@ -53,6 +53,8 @@ I use Python for data analysis and forecasting, DuckDB for analytical queries, a
 - **Anomaly investigation.** Review weeks with unusually high gap days among new cases, inspect the largest case's contribution and its source records, or compare two archived IPL snapshots to see which cases explain the difference.
 - **Data quality.** Review errors, check findings, and time coverage for a selected period, then open the affected source records.
 
+{% include figure image_path="/images/iq-tool-feature-overview.png" alt="German diagram of the four IQ-Analyse-Tool functions: forecasting, analysis, anomaly investigation, and data quality." caption="IQ-Analyse-Tool prototype feature overview (German). It covers forecasting, operational analysis, anomaly investigation, and data quality." %}
+
 ### What I Am Testing Now
 
 One question is whether the tool counts cases consistently. A case can appear in several data snapshots. Those snapshots show how the recorded figures evolve, while the forecast needs to count each case once. Another question is whether users can interpret the results for a given cutoff date and see how much uncertainty surrounds the projected total.
