@@ -8,7 +8,7 @@ excerpt: 'A year of developing the IQ-Analyse-Tool, from the first prototype to 
 
 *Project journal, 18 December 2026*
 
-In December 2025, I began assessing whether the IQ-Analyse-Tool was feasible. A year later, we have a prototype running on real SAP data. The most important change over that year was how I worked with the customer.
+In December 2025, as part of my work at AOK Rheinland/Hamburg, I began assessing whether the IQ-Analyse-Tool was feasible. A year later, we have a prototype running on real SAP data. The most important change over that year was how I worked with the customer.
 
 ## December 2025 to June 2026
 
