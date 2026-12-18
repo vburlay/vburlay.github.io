@@ -10,6 +10,10 @@ excerpt: 'A year of developing the IQ-Analyse-Tool, from the first prototype to 
 
 In December 2025, as part of my work at AOK Rheinland/Hamburg, I began assessing whether the IQ-Analyse-Tool was feasible. A year later, we have a prototype running on real SAP data. The most important change over that year was how I worked with the customer.
 
+## Where the Project Started
+
+The original project began in SAP BW in 2014. Its purpose was to calculate Lücken Target, a measure based on cases involving periods when a person was without AOK coverage. As the original SAP BW project approached completion in December 2025, I saw an opportunity to use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for the IQ-Analyse-Tool, with data analysis and forecasting as its first priorities.
+
 ## December 2025 to June 2026
 
 From January through June, I built a substantial first prototype. It gave us a concrete starting point, but the functionality I had built did not fit the customer's workflow. By June, I could see where my approach had gone wrong. I had brought the customer a finished solution before involving him in deciding what it should do.
@@ -25,6 +29,8 @@ We set up weekly 30-minute meetings so the customer could review the latest resu
 In September, I started a new mock-up with synthetic data. By mid-October, the customer and I had formulated the analytical problem together: how many cases and gap days have we recorded so far, how many more might we expect, and what is the projected total by a selected date?
 
 Once the customer approved the analytical scope, I sent it to my manager along with a management memorandum explaining the project's purpose and my role. With her agreement, we moved into prototype development.
+
+The customer and I agreed to start with the first block of tasks and see how it worked in practice. If that first block proves useful in testing, we plan to add the second. The results from the second block would then inform whether we extend the tool to the remaining parts of the original project.
 
 ## December 2026: Practical Testing With SAP Data
 
@@ -43,5 +49,7 @@ I plan to hand over production engineering, including deployment architecture, t
 ## What Comes Next
 
 In 2027, I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
+
+Our longer-term plan is to extend the tool into prescriptive analytics. After forecasting, the next analytical step would be to assess where targets are at risk and identify risks within the process. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
 
 If the customer requests a wider rollout, the tool could support two or three more users and apply the same analytical approach to another data source. If that wider use calls for an API, FastAPI is one option for the team responsible for integration.
