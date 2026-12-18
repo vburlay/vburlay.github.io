@@ -3,18 +3,32 @@ title: 'IQ-Analyse-Tool: From Mock-up to Practical Testing'
 layout: single
 permalink: /blog/iq-analyse-tool-prototype/
 author_profile: true
-excerpt: 'A project journal entry on testing an operational forecasting prototype with SAP data.'
+excerpt: 'A year of developing the IQ-Analyse-Tool, from the first prototype to weekly customer feedback and practical testing with SAP data.'
 ---
 
-I started the IQ-Analyse-Tool with a practical question: how many cases and gap days have we recorded so far, and how many more might we expect by a selected date? I wanted users to see the observed figures, the additional volume still expected, and the projected total together.
+*Project journal, 18 December 2026*
 
-## Agreeing on the Analytical Scope
+In December 2025, I began assessing whether the IQ-Analyse-Tool was feasible. A year later, we have a prototype running on real SAP data. The most important change over that year was how I worked with the customer.
 
-Before we began work on the prototype, I worked with the customer to define the analytical question and confirm what the tool needed to show. Once the customer approved the scope, I sent it to my manager along with a memo explaining the purpose of the project and my role. With her agreement, we began developing the prototype.
+## December 2025 to June 2026
 
-## From Synthetic Data to SAP
+From January through June, I built a substantial first prototype. It gave us a concrete starting point, but the functionality I had built did not fit the customer's workflow. By June, I could see where my approach had gone wrong. I had brought the customer a finished solution before involving him in deciding what it should do.
 
-I used synthetic data in the first mock-up to explore the workflow and how to present the forecast. The agreed prototype now uses real SAP data and is undergoing practical testing. Its forecasting models run end to end and provide illustrative estimates for this phase.
+## July 2026: Working With the Customer
+
+In July, the customer approached me and said he liked the work, but would not use the functionality I had developed. We began working together from that point. Reading Barbara Minto's *The Pyramid Principle* helped me put the customer's question first and organize our discussions around it.
+
+We set up weekly 30-minute meetings so the customer could review the latest results, try the tool himself, and give feedback for the next iteration. We also met in person. That feedback shaped the tool while its design was still open and helped us converge on a workflow the customer could use.
+
+## September to Mid-October 2026: Mock-up and Agreement
+
+In September, I started a new mock-up with synthetic data. By mid-October, the customer and I had formulated the analytical problem together: how many cases and gap days have we recorded so far, how many more might we expect, and what is the projected total by a selected date?
+
+Once the customer approved the analytical scope, I sent it to my manager along with a management memorandum explaining the project's purpose and my role. With her agreement, we moved into prototype development.
+
+## December 2026: Practical Testing With SAP Data
+
+The current prototype uses real SAP data and working illustrative forecasting models. The prototype and its current functionality meet the customer's needs for this phase, and we are continuing to test and develop it.
 
 ## What I Am Testing Now
 
