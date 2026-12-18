@@ -35,6 +35,9 @@ better decisions in complex operational environments.
 ## Areas
 
 ### Project Journal / Development Log
+
+- [IQ-Analyse-Tool: From Mock-up to Practical Testing]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+
 Ongoing development of the IQ Early Warning System,
 including architecture, experiments, iterations,
 business discussions, and system evolution.
