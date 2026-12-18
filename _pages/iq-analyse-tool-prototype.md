@@ -34,6 +34,12 @@ The current prototype uses real SAP data and working illustrative forecasting mo
 
 One question is whether the tool counts cases consistently. A case can appear in several data snapshots. Those snapshots show how the recorded figures evolve, while the forecast needs to count each case once. Another question is whether users can interpret the results for a given cutoff date and see how much uncertainty surrounds the projected total.
 
+## My Role in the Project
+
+As the project developed, I clarified the responsibilities I want to retain as the analytical owner. I plan to remain responsible for the analytical concept, the mathematical formulation of the problem, and the forecasting models. In line with the management memorandum, I will continue to take responsibility for validating the results the application produces and explaining how to interpret them in the operational context. Jupyter notebooks will remain my working environment for exploring the data, testing assumptions, and comparing models.
+
+I plan to hand over production engineering, including deployment architecture, to the engineers responsible for running the application in production.
+
 ## What Comes Next
 
 In 2027, I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
