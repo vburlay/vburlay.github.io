@@ -1,22 +1,24 @@
 ---
-title: 'IQ-Analyse-Tool: From Mock-up to Practical Testing'
+title: 'Equa Analytics Tools: From Mock-up to Practical Testing'
 layout: single
 permalink: /blog/iq-analyse-tool-prototype/
 author_profile: true
-excerpt: 'A year of developing the IQ-Analyse-Tool, from the first prototype to weekly customer feedback and practical testing with SAP data.'
+excerpt: 'A year of developing Equa Analytics Tools, from the first mock-up to weekly customer feedback and practical testing with SAP data.'
 ---
 
 *Project journal, 18 December 2026*
 
 At AOK Rheinland/Hamburg, I began exploring whether years of SAP BW data could answer new operational questions. The turning point came when I started working with the customer each week to shape the tool around those questions.
 
+The current project is Equa Analytics Tools. The German feature overview below refers to the same tool as IQ-Analyse-Tool.
+
 ## 2014-2025: The SAP BW Project
 
-The original project began in SAP BW in 2014. Its purpose was to calculate Lücken Target, a measure based on cases involving periods when a person was without AOK coverage.
+The original project began in SAP BW in 2014. Its purpose was to calculate Lücken Target, a measure based on cases involving periods when a person was without AOK coverage. In this article, gap days are days without that coverage.
 
 ## December 2025: Assessing the Opportunity
 
-As the original SAP BW project approached completion, I began assessing whether we could use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for the IQ-Analyse-Tool, with data analysis and forecasting as its first priorities.
+As the original SAP BW project approached completion, I began assessing whether we could use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for Equa Analytics Tools, with data analysis and forecasting as its first priorities.
 
 ## January to June 2026: The First Prototype
 
@@ -24,7 +26,7 @@ From January through June, I built a substantial first prototype. It gave us a c
 
 ## July 2026: Working With the Customer
 
-In July, the customer approached me and said he liked the work, but would not use the functionality I had developed. We began working together from that point. Reading Barbara Minto's *The Pyramid Principle* helped me put the customer's question first and organize our discussions around it.
+In July, the customer told me he liked the [IQ Early Warning System mock-up]({{ '/decision_intelligence/' | relative_url }}) I had shown using SAP data. He found it too complex for his workflow and would not use the functionality I had developed. I stopped work on the mock-up as a standalone project and began working with him on the analytical questions that mattered most to him. Reading Barbara Minto's *The Pyramid Principle* helped me organize our discussions around those questions.
 
 We set up weekly 30-minute meetings so the customer could review the latest results, try the tool himself, and give feedback for the next iteration. We also met in person. That feedback shaped the tool while its design was still open and helped us converge on a workflow the customer could use.
 
@@ -61,7 +63,7 @@ One question is whether the tool counts cases consistently. A case can appear in
 
 ### Parallel Work: MITx Methods Track
 
-Alongside my work on the IQ-Analyse-Tool, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
+Alongside my work on Equa Analytics Tools, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
 
 ## 2027: Model Evaluation
 
@@ -71,6 +73,6 @@ I plan to explore the data in Jupyter and compare simple baselines with ARIMA, S
 
 If the first block proves useful in testing, we plan to add the second. Its results would then inform whether we extend the tool to the remaining parts of the original project.
 
-Our longer-term plan is to extend the tool into prescriptive analytics. After forecasting, the next analytical step would be to assess where targets are at risk and identify risks within the process. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
+Our longer-term plan is to extend the tool into prescriptive analytics. The early mock-up explored ideas we may revisit, including risk assessment, scenario simulation, and intervention analysis. After forecasting, the next analytical step would be to assess where targets are at risk. A decision-support component could then compare scenarios and possible interventions, including how each measure might reduce the risk of missing a target or address a risk in the process itself.
 
 If the customer requests a wider rollout, the tool could support two or three more users and apply the same analytical approach to another data source. The engineers responsible for production integration could consider FastAPI for an API and Redis if the application needs caching.

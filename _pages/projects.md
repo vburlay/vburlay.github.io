@@ -14,30 +14,26 @@ header:
   overlay_filter: 0.5
 ---
 
-# Projects
-
-A selection of technical and analytical projects developed over the last years,
-covering computer vision, forecasting, predictive analytics,
-API development, and operational analytics.
-
-The projects combine machine learning,
-time-series analysis, analytical system design,
-and decision-oriented data workflows.
-
----
-
 ## Operational Analytics and Forecasting
 
-### [IQ-Analyse-Tool]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+### [Equa Analytics Tools]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
 
-An operational analytics and forecasting prototype developed at AOK
-Rheinland/Hamburg. It analyzes cases and gap days, compares weekly forecasts
+**Current prototype at AOK Rheinland/Hamburg.** It analyzes cases and days
+without AOK coverage (gap days), compares weekly forecasts
 with SAP HANA actuals, and lets users trace unusual weeks, differences
 between archived snapshots, and data quality findings to the underlying records.
 
 The prototype uses **Python, DuckDB, and Dash** and is undergoing practical
-testing with SAP data. I lead the analytical design, model evaluation, and
-interpretation of results.
+testing with SAP data. I am responsible for the analytical design, forecast
+validation, and interpretation of results. A broader comparison of forecasting
+models is planned for 2027.
+
+### [IQ Early Warning System]({{ '/decision_intelligence/' | relative_url }})
+
+**Archived mock-up.** This earlier decision-support concept informed Equa Analytics Tools.
+Work on it as a standalone project stopped after customer feedback on its
+complexity. Its risk assessment, scenario simulation, and intervention
+analysis could inform future extensions of Equa Analytics Tools.
 
 ---
 
@@ -111,35 +107,3 @@ The application provides:
 - model inference endpoints
 - automated defect classification
 - integration-ready prediction services using **FastAPI**
-
----
-
-## Decision Intelligence
-
-### [IQ Early Warning System](https://github.com/vburlay/risk-forecast-intelligence)
-
-Operational decision intelligence prototype designed
-to detect emerging risks, forecast instability,
-and support proactive decision-making under uncertainty.
-
-The system combines:
-
-- operational monitoring
-- forecasting and baseline modeling
-- anomaly detection
-- probabilistic risk assessment
-- scenario simulation
-- intervention analysis
-
-Core focus areas include:
-
-- temporal risk dynamics
-- early warning signals
-- operational steering
-- team-level risk prioritization
-- time-to-risk estimation
-- decision-support logic
-
-The public prototype uses synthetically generated operational data
-and explores how analytical systems can transform
-operational signals into structured decision intelligence.

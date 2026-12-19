@@ -4,51 +4,27 @@ layout: single
 author_profile: true
 
 excerpt: >
-  Decision Intelligence, Operational Analytics,
-  Forecasting, Risk-Oriented Systems,
-  and Analytical Thinking under Uncertainty.
+  BI engineering, forecasting, and decision support for operational teams.
 
 header:
   overlay_image: /images/piter.jpg
   overlay_filter: 0.5
 ---
 
-# About me
+## About me
 
-I am a Business Intelligence Engineer and Analytics professional
-focused on operational analytics, forecasting,
-and decision intelligence systems.
+I am a BI engineer at AOK Rheinland/Hamburg. I build analytical tools that
+help operational teams understand their data, forecast what may happen next,
+and decide where to focus their attention.
 
-My work centers on turning operational data into structured signals
-for monitoring, risk assessment,
-and decision support under uncertainty.
+## Featured Project
 
-Current focus areas:
+[Equa Analytics Tools]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+is a forecasting and analysis prototype that I developed with the customer.
+It is being tested with SAP data. I am responsible for the analytical design,
+forecast validation, and interpretation of results.
 
-- operational analytics and KPI systems
-- forecasting and temporal dynamics
-- anomaly and instability detection
-- probabilistic risk thinking
-- decision intelligence prototypes
-- analytical system design
-
-You can explore selected work in the
-[Projects]({{ site.url }}/projects/)
-and
-[Decision Intelligence]({{ site.url }}/decision_intelligence/)
-sections.
-
----
-
-## Current Focus
-
-I am focusing on the development of analytical systems for operational
-decision support, with emphasis on forecasting, risk signals,
-and early detection of process instability.
-
-The direction combines practical BI engineering with decision intelligence:
-turning operational data into interpretable signals that support monitoring,
-prioritization, and intervention planning.
+See [Projects]({{ '/projects/' | relative_url }}) for other selected work.
 
 ---
 
@@ -158,9 +134,8 @@ Studies in:
 I am deepening my work at the intersection of probability, statistics,
 forecasting, operational risk analysis, and decision intelligence.
 
-This includes a long-term quantitative learning path through the MITx Statistics
-& Data Science MicroMasters track, with the goal of strengthening the quantitative
-basis for decision support under uncertainty.
+I am pursuing the MITx Statistics and Data Science program (Methods Track)
+and applying what I learn to forecast uncertainty and model evaluation.
 
 ---
 
@@ -176,8 +151,7 @@ basis for decision support under uncertainty.
 
 ## CV
 
-German version:
-[CV]({{ site.url }}/download/Lebenslauf_Vladimir_Burlay_Modern.pdf)
+[Download my CV (German, PDF)]({{ '/download/Lebenslauf_Vladimir_Burlay_Modern.pdf' | relative_url }})
 
 ---
 
@@ -189,4 +163,4 @@ For inquiries or collaboration opportunities:
 
 ---
 
-_Update: 2026/07/20_
+_Updated: 19 December 2026_
