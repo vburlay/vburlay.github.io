@@ -19,7 +19,7 @@ and decide where to focus their attention.
 
 ## Featured Project
 
-[Equa Analytics Tools]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+[IQ-Analyse-Tool]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
 is a forecasting and analysis prototype that I developed with the customer.
 It is being tested with SAP data. I am responsible for the analytical design,
 forecast validation, and interpretation of results.

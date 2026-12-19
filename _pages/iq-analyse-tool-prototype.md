@@ -1,16 +1,16 @@
 ---
-title: 'Equa Analytics Tools: From Mock-up to Practical Testing'
+title: 'IQ-Analyse-Tool: From Mock-up to Practical Testing'
 layout: single
 permalink: /blog/iq-analyse-tool-prototype/
 author_profile: true
-excerpt: 'A year of developing Equa Analytics Tools, from the first mock-up to weekly customer feedback and practical testing with SAP data.'
+excerpt: 'A year of developing IQ-Analyse-Tool, from the first mock-up to weekly customer feedback and practical testing with SAP data.'
 ---
 
 *Project journal, 18 December 2026*
 
 At AOK Rheinland/Hamburg, I began exploring whether years of SAP BW data could answer new operational questions. The turning point came when I started working with the customer each week to shape the tool around those questions.
 
-The current project is Equa Analytics Tools. The German feature overview below refers to the same tool as IQ-Analyse-Tool.
+The feature overview below is in German.
 
 ## 2014-2025: The SAP BW Project
 
@@ -18,7 +18,7 @@ The original project began in SAP BW in 2014. Its purpose was to calculate Lück
 
 ## December 2025: Assessing the Opportunity
 
-As the original SAP BW project approached completion, I began assessing whether we could use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for Equa Analytics Tools, with data analysis and forecasting as its first priorities.
+As the original SAP BW project approached completion, I began assessing whether we could use the data accumulated between 2014 and 2025 to give the customer more insight into the cases and how they develop over time. That became the starting point for IQ-Analyse-Tool, with data analysis and forecasting as its first priorities.
 
 ## January to June 2026: The First Prototype
 
@@ -63,7 +63,7 @@ One question is whether the tool counts cases consistently. A case can appear in
 
 ### Parallel Work: MITx Methods Track
 
-Alongside my work on Equa Analytics Tools, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
+Alongside my work on IQ-Analyse-Tool, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
 
 ## 2027: Model Evaluation
 

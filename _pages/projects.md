@@ -16,7 +16,7 @@ header:
 
 ## Operational Analytics and Forecasting
 
-### [Equa Analytics Tools]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+### [IQ-Analyse-Tool]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
 
 **Current prototype at AOK Rheinland/Hamburg.** It analyzes cases and days
 without AOK coverage (gap days), compares weekly forecasts
@@ -30,10 +30,10 @@ models is planned for 2027.
 
 ### [IQ Early Warning System]({{ '/decision_intelligence/' | relative_url }})
 
-**Archived mock-up.** This earlier decision-support concept informed Equa Analytics Tools.
+**Archived mock-up.** This earlier decision-support concept informed IQ-Analyse-Tool.
 Work on it as a standalone project stopped after customer feedback on its
 complexity. Its risk assessment, scenario simulation, and intervention
-analysis could inform future extensions of Equa Analytics Tools.
+analysis could inform future extensions of IQ-Analyse-Tool.
 
 ---
 

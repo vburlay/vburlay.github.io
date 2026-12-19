@@ -15,7 +15,7 @@ header:
 
 ## Project Journal
 
-### [Equa Analytics Tools: From Mock-up to Practical Testing]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
+### [IQ-Analyse-Tool: From Mock-up to Practical Testing]({{ '/blog/iq-analyse-tool-prototype/' | relative_url }})
 
 *18 December 2026*
 
