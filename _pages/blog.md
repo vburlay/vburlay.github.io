@@ -22,6 +22,16 @@ header:
 How customer feedback reshaped the original idea and led to a forecasting
 prototype now being tested with SAP data.
 
+## Mathematical Problem Solving
+
+[How Much Independence Does the Weak Law Need?]({{ '/blog/weak-law-pairwise-independence/' | relative_url }})
+
+*Problem note 01 | 20 December 2026*
+
+A proof of the weak law for pairwise independent random variables and
+examples that distinguish pairwise independence, mutual independence,
+and identical distributions.
+
 ## Applied Mathematics & Statistical Methods
 
 ### Methods Notes
