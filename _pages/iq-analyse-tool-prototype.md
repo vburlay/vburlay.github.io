@@ -65,9 +65,27 @@ One question is whether the tool counts cases consistently. A case can appear in
 
 Alongside my work on IQ-Analyse-Tool, I am pursuing the MITx Statistics and Data Science program (Methods Track). My first course in the program is MITx 6.431x, *Probability - The Science of Uncertainty and Data*. I use the project as a practical test bed for applying what I learn about probability to forecast uncertainty and the interpretation of results.
 
-## 2027: Model Evaluation
+## 2027 Roadmap
 
-I plan to explore the data in Jupyter and compare simple baselines with ARIMA, SARIMA, and suitable machine learning approaches. I want to test the candidates across historical cutoff dates using only data that would have been available at each cutoff. That should help me choose a model based on how consistently it forecasts cases and gap days for the decisions the tool supports.
+The first [research note on the forecast target]({{ '/blog/iq-analyse-tool-forecast-target/' | relative_url }})
+defines the quantities I want to predict and sets out the first model
+comparison I plan to run in Jupyter. The
+[research timeline]({{ '/blog/' | relative_url }}#iq-analyse-tool-research-timeline)
+shows the order of the notes and the stages planned for 2027.
+
+### January 2027: Exploratory Data Analysis
+
+I plan to begin in Jupyter by checking snapshot coverage, repeated records, missing values, and when cases and their gap-day values become observable. I will examine the distributions of weekly case counts and gap days per case, and investigate how their means and variances change over time. This work will help me formulate hypotheses about data quality, seasonality, and changes in the series before choosing candidate models.
+
+### Spring 2027: Forecast Development and Validation
+
+I plan to compare direct forecasts of total gap days with separate forecasts of case counts and days per case. I will establish simple baselines, then evaluate ARIMA, SARIMA, and suitable machine learning methods on the same historical cutoff dates. At each cutoff, I will use only data available at the time. I plan to compare errors across forecast horizons and check predictive interval coverage where intervals are available. I will agree with the customer on the forecast horizons and what level of accuracy would be useful in practice.
+
+### Target by Summer 2027: Prototype Integration and Handover
+
+My aim is to select and integrate the strongest validated candidate into the working prototype and demonstrate it to the AI and Machine Learning team. I will bring the evaluation results, data requirements, and known limitations to that review. The handover discussion will cover how the model is updated, how forecast quality is monitored, and who owns deployment and operation. I intend to remain responsible for the analytical design, validation, and interpretation of the results. The production engineering team would own deployment once the approach is agreed.
+
+These are target stages. The timing depends on historical data coverage, the backtest results, and agreements with the customer and the deployment team.
 
 ## Longer-Term Plans: Extending the Scope
 

@@ -159,7 +159,7 @@ and applying what I learn to forecast uncertainty and model evaluation.
 
 For inquiries or collaboration opportunities:
 
-📧 [vladimir.burlay@gmail.com](mailto:vladimir.burlay@gmail.com)
+📧 [wladimir.burlay@gmail.com](mailto:wladimir.burlay@gmail.com)
 
 ---
 
