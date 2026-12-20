@@ -2,6 +2,8 @@
 title: 'IQ-Analyse-Tool: From Mock-up to Practical Testing'
 layout: single
 permalink: /blog/iq-analyse-tool-prototype/
+blog_section: project-journal
+blog_date: '2026-12-18'
 author_profile: true
 excerpt: 'A year of developing IQ-Analyse-Tool, from the first mock-up to weekly customer feedback and practical testing with SAP data.'
 ---

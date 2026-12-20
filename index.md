@@ -24,7 +24,9 @@ is a forecasting and analysis prototype that I developed with the customer.
 It is being tested with SAP data. I am responsible for the analytical design,
 forecast validation, and interpretation of results.
 
-See [Projects]({{ '/projects/' | relative_url }}) for other selected work.
+See [Projects]({{ '/projects/' | relative_url }}) for other selected work
+and [Blog]({{ '/blog/' | relative_url }}) for mathematical problems,
+applied methods, and project research.
 
 ---
 

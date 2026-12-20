@@ -1,0 +1,12 @@
+- id: project-journal
+  title: Project Journal
+  description: Case studies on how analytical projects develop through customer feedback and practical testing.
+- id: mathematical-problem-solving
+  title: Mathematical Problem Solving
+  description: Standalone mathematical problems with proofs and counterexamples.
+- id: applied-methods
+  title: Applied Statistics & Machine Learning
+  description: Statistical and machine learning methods that can be used across projects.
+- id: project-research
+  title: Project Research
+  description: Mathematical formulations, hypotheses, evaluation protocols, and results for individual projects.

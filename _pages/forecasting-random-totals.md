@@ -2,6 +2,8 @@
 title: 'When Can We Forecast a Total as Count × Average Size?'
 layout: single
 permalink: /blog/forecasting-random-totals/
+blog_section: applied-methods
+blog_date: '2026-12-20'
 author_profile: true
 excerpt: 'A conditional expectation result for random sums, with a counterexample and implications for forecasting.'
 ---

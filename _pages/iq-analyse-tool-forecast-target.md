@@ -2,6 +2,8 @@
 title: 'Defining the Forecast Target for IQ-Analyse-Tool'
 layout: single
 permalink: /blog/iq-analyse-tool-forecast-target/
+blog_section: project-research
+blog_date: '2026-12-20'
 author_profile: true
 excerpt: 'Research note 01 on forecast targets, conditional expectation, and a planned model comparison.'
 ---

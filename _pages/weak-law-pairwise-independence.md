@@ -2,6 +2,8 @@
 title: 'How Much Independence Does the Weak Law Need?'
 layout: single
 permalink: /blog/weak-law-pairwise-independence/
+blog_section: mathematical-problem-solving
+blog_date: '2026-12-20'
 author_profile: true
 excerpt: 'A probability problem on the weak law of large numbers, pairwise independence, and the variance of a sample mean.'
 ---
