@@ -6,7 +6,7 @@ author_profile: true
 excerpt: 'Research note 01 on forecast targets, conditional expectation, and a planned model comparison.'
 ---
 
-*Applied Statistics & Machine Learning · Research note 01 · 20 December 2026*
+*Project Research · Research note 01 · 20 December 2026*
 
 [Research timeline and reading order]({{ '/blog/' | relative_url }}#iq-analyse-tool-research-timeline)
 
@@ -82,6 +82,9 @@ The product follows under that conditional mean assumption. The derivation
 allows dependence among case-level values. If higher-count periods tend to
 have a different average number of days per case after accounting for the
 available information, the product formula may no longer be appropriate.
+The [companion methods note]({{ '/blog/forecasting-random-totals/' | relative_url }})
+gives a counterexample and shows how to determine the direction of the error.
+
 The framework uses conditional distributions and expectation from
 [MITx 6.431x, Probability - The Science of Uncertainty and Data](https://openlearning.mit.edu/courses-programs/mitx-courses/probability-science-uncertainty-and-data).
 

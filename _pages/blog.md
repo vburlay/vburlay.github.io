@@ -22,9 +22,20 @@ header:
 How customer feedback reshaped the original idea and led to a forecasting
 prototype now being tested with SAP data.
 
-## Applied Statistics & Machine Learning
+## Applied Mathematics & Statistical Methods
 
-### IQ-Analyse-Tool Research Timeline
+### Methods Notes
+
+[When Can We Forecast a Total as Count × Average Size?]({{ '/blog/forecasting-random-totals/' | relative_url }})
+
+*Methods note 01 | 20 December 2026*
+
+A short proof and a counterexample for forecasting totals such as service
+workload, sales volume, and gap days.
+
+### Project Research
+
+#### IQ-Analyse-Tool Research Timeline
 {: #iq-analyse-tool-research-timeline}
 
 Read the research notes in numbered order. Each note records its date and
