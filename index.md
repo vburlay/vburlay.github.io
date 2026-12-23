@@ -81,6 +81,7 @@ Studies in:
 
 ## Certifications
 
+- [Probability: The Science of Uncertainty and Data (MITx 6.431x)](https://learn.mit.edu/certificate/course/7ee30008-5bae-4160-8698-f068fbd1fc0e)
 - [TensorFlow Developer Certificate](https://www.credential.net/43e89713-a780-484f-957e-b9e5a7d72696#acc.zeXnIt5o)
 - [edX Verified Certificate for Introduction to Probability](https://courses.edx.org/certificates/49183954950c4c2f93a1ecc348198cf8) (edX, issued June 2026)
 - [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/XE5L6AENRSP5)
